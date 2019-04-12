@@ -8,7 +8,7 @@ Users can:
 * Log Out 
 * Create Routes (viewable by everyone) 
 * Log Workouts (public or private)
-* View Leaderboard for Specific Routes
+* View Leader (fastest time) for Specific Routes
 
 
 
