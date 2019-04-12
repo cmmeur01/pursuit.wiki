@@ -6,18 +6,18 @@
           1: {
             id: 1,
             username: "super_cyclist",
-            routes: [1, 3],
-            workouts: [1, 2, 5]
+            routeIds: [1, 3],
+            workoutIds: [1, 2, 5]
           },
           2: {
             id: 2,
             username: "ron_runner",
-            routes: [2],
-            workouts: [3, 4],
+            routeIds: [2],
+            workoutIds: [3, 4],
             avatar: "https://www.cutedogs.com/1.jpg"
           }
         },
-        chirps: {
+        routes: {
           1: {
             id: 1,
             body: "bluebirds like blueberries",
