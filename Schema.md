@@ -36,7 +36,5 @@
 | description  | text  |   |
 | sport  | string  | not null , indexed |
 | duration  | int  | not null  |
-|   |   |   |
-|   |   |   |
-duration:
-date:
+| date   | datetime  | not null  |
+| timestamps  | datetime  | not null  |
