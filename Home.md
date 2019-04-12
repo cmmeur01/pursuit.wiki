@@ -7,8 +7,9 @@ Users can:
 * Log In 
 * Log Out 
 * Create Routes (viewable by everyone) 
+* View Leader (fastest (public) workout) for Specific Routes
 * Log Workouts (public or private)
-* View Leader (fastest time) for Specific Routes
+* View Workout Totals (time / distance by sport)
 
 
 
