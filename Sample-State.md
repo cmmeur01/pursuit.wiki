@@ -2,27 +2,7 @@
 
     {
       entities: {
-        chirps: {
-          1: {
-            id: 1,
-            body: "bluebirds like blueberries",
-            authorId: 11,
-            likerIds: [11, 25]
-          },
-          2: {
-            id: 2,
-            body: "bluebirds also like blue potatoes",
-            authorId: 25,
-            likerIds: []
-          },
-          3: {
-            id: 3,
-            body: "bluebirds are more like fruit",
-            authorId: 11,
-            likerIds: [25]
-          }
-        },
-         users: {
+        users: {
           1: {
             id: 1,
             username: "super_cyclist",
@@ -36,6 +16,20 @@
             workouts: [3, 4],
             avatar: "https://www.cutedogs.com/1.jpg"
           }
+        },
+        chirps: {
+          1: {
+            id: 1,
+            body: "bluebirds like blueberries",
+            authorId: 11,
+            likerIds: [11, 25]
+          },
+          2: {
+            id: 2,
+            body: "bluebirds also like blue potatoes",
+            authorId: 25,
+            likerIds: []
+          }
         }
       },
       ui: {
@@ -43,8 +37,8 @@
       },
       errors: {
         login: ["Incorrect username/password combination"],
-        workoutForm: ["Chirp body cannot be blank"],
-        routeBuilder: []
+        workoutForm: [],
+        routeBuilder: ["Route must have an end point"]
       },
       session: { currentUserId: 2 }
     }
