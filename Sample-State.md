@@ -31,9 +31,13 @@
           },
           2: {
             id: 2,
-            body: "bluebirds also like blue potatoes",
-            authorId: 25,
-            likerIds: []
+            userId: 2,
+            title: "Flat ride",
+            distance: 5000,
+            elevation: 50,
+            start: "googlemaps polyline string",
+            end: "googlemaps polyline string",
+            route: "googlemaps polyline string"
           }
         }
       },
