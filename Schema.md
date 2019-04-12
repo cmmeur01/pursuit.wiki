@@ -1,4 +1,4 @@
-Users Table
+# Users Table
 id:
 username: 
 email: 
@@ -6,7 +6,7 @@ password_digest:
 session_token: 
 timestamps
 
-Routes Table
+# Routes Table
 id:
 user_id:
 title:
@@ -17,7 +17,7 @@ route between start and end
 distance:
 elevation:
 
-Workouts Table
+# Workouts Table
 id:
 user_id:
 route_id:
