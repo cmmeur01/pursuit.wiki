@@ -1,6 +1,6 @@
 # Welcome to the Pursuit!
 
-Pursuit is a fitness tracker that allows users to create routes with GoogleMapsAPI as well as track their workouts on those routes. 
+Pursuit is a fitness tracker that allows users to create workout routes as well as track their workouts on those routes. 
 
 Users can: 
 * Sign Up 
