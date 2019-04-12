@@ -9,16 +9,22 @@
 | session_token  | string  | not null, unique, indexed |
 | timestamps  | datetime  | not null  |
 
-# Routes Table
-id:
-user_id:
-title:
-description:
-start:
-end:
-route between start and end
-distance:
-elevation:
+
+
+## Routes Table
+| column name  | data type  | details  |
+|---|---|---|
+| id  | int  |   |
+| user_id  | int  |   |
+| title  | string  |   |
+| description  | text  |   |
+| start_pos  |   |   |
+| end_pos  |   |   |
+| route  |   |   |
+| distance  | float  |   |
+| elevation  | float  |   |
+| timestamps  | datetime  |   |
+
 
 # Workouts Table
 id:
