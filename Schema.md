@@ -8,7 +8,7 @@
 | password_digest  | string  | not null  |
 | session_token  | string  | not null, unique, indexed |
 | timestamps  | datetime  | not null  |
-
+### Users have_many :routes, :workouts
 
 
 ## Routes Table
