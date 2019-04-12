@@ -21,3 +21,8 @@
 
 
 # Backend Routes
+### Users
+* GET /api/users
+    - Gets users / public workouts
+* POST /api/users
+    - Sign up new user
