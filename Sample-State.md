@@ -32,12 +32,35 @@
           2: {
             id: 2,
             userId: 2,
-            title: "Flat ride",
+            title: "Flat roads",
             distance: 5000,
             elevation: 50,
             start: "googlemaps polyline string",
             end: "googlemaps polyline string",
             route: "googlemaps polyline string"
+          }
+        },
+        workouts: {
+          1: {
+            id: 1,
+            userId: 1,
+            routeId: 1,
+            title: "Fun Saturday!",
+            description: "Had one flat tire during the ride",
+            sport: "cycling",
+            duration: 150,
+            date: 4/12/2019,
+            shared: true
+          },
+          3: {
+            id: 3,
+            userId: 2,
+            routeId: 2,
+            title: "Marathon practice",
+            sport: "running",
+            duration: 180,
+            date: 4/08/2019,
+            shared: true
           }
         }
       },
