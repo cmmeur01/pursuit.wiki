@@ -16,22 +16,27 @@
 |---|---|---|
 | id  | int  | not null, primary key  |
 | user_id  | int  | not null, foreign key, indexed  |
-| title  | string  | not null  |
+| title  | string  | not null, unique  |
 | description  | text  |   |
-| start_pos  | string  | not null  |
-| end_pos  | string  | not null  |
+| start  | string  | not null  |
+| end  | string  | not null  |
 | route  | string  | not null  |
 | distance  | float  | not null  |
 | elevation  | float  | not null  |
 | timestamps  | datetime  | not null  |
 
 
-# Workouts Table
-id:
-user_id:
-route_id:
-title:
-description:
-sport:
+## Workouts Table
+| column name  | data type  | details  |
+|---|---|---|
+| id  | int  | not null, primary key  |
+| user_id  | int  | not null, foreign key, indexed  |
+| route_id  | int  | not null, foreign key, indexed  |
+| title  | string  | not null, unique  |
+| description  | text  |   |
+| sport  | string  | not null , indexed |
+| duration  | int  | not null  |
+|   |   |   |
+|   |   |   |
 duration:
 date:
