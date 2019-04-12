@@ -7,6 +7,7 @@
 | username  | string  | not null, unique, indexed  |
 | password_digest  | string  | not null  |
 | session_token  | string  | not null, unique, indexed |
+| avatar  | string  |  |
 | timestamps  | datetime  | not null  |
 
 User has_many :routes, :workouts
