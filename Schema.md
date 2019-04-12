@@ -14,16 +14,16 @@
 ## Routes Table
 | column name  | data type  | details  |
 |---|---|---|
-| id  | int  |   |
-| user_id  | int  |   |
-| title  | string  |   |
+| id  | int  | not null, primary key  |
+| user_id  | int  | not null, foreign key, indexed  |
+| title  | string  | not null  |
 | description  | text  |   |
-| start_pos  |   |   |
-| end_pos  |   |   |
-| route  |   |   |
-| distance  | float  |   |
-| elevation  | float  |   |
-| timestamps  | datetime  |   |
+| start_pos  | string  | not null  |
+| end_pos  | string  | not null  |
+| route  | string  | not null  |
+| distance  | float  | not null  |
+| elevation  | float  | not null  |
+| timestamps  | datetime  | not null  |
 
 
 # Workouts Table
