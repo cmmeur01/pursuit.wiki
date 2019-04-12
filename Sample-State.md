@@ -20,9 +20,14 @@
         routes: {
           1: {
             id: 1,
-            body: "bluebirds like blueberries",
-            authorId: 11,
-            likerIds: [11, 25]
+            userId: 1,
+            title: "Mountain roads",
+            description: "7,000ft of climbing",
+            distance: 15000,
+            elevation: 7000,
+            start: "googlemaps polyline string",
+            end: "googlemaps polyline string",
+            route: "googlemaps polyline string"
           },
           2: {
             id: 2,
