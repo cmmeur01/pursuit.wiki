@@ -1,10 +1,13 @@
-# Users Table
-id:
-username: 
-email: 
-password_digest:
-session_token: 
-timestamps
+# Pursuit App Schema
+
+## Users Table
+| column name  | data type  | details  |
+|---|---|---|
+| id  | int  | not null,  |
+| username  | string  | not null,  |
+| password_digest  | string  | not null,  |
+| session_token  | string  | not null,  |
+| timestamps  | datetime  | not null  |
 
 # Routes Table
 id:
