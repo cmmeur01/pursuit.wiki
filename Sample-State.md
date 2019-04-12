@@ -23,17 +23,17 @@
           }
         },
          users: {
-          11: {
-            id: 11,
-            username: "blue_macaw",
-            authoredChirpIds: [1, 3],
-            likedChirpIds: [1],
+          1: {
+            id: 1,
+            username: "super_cyclist",
+            routes: [1, 3],
+            workouts: [1, 2, 5]
           },
-          25: {
-            id: 25,
-            username: "blue_toucan",
-            authoredChirpIds: [2],
-            likedChirpIds: [1, 3],
+          2: {
+            id: 2,
+            username: "ron_runner",
+            routes: [2],
+            workouts: [3, 4],
             imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
           }
         }
