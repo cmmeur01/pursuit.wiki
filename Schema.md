@@ -3,10 +3,10 @@
 ## Users Table
 | column name  | data type  | details  |
 |---|---|---|
-| id  | int  | not null,  |
-| username  | string  | not null,  |
-| password_digest  | string  | not null,  |
-| session_token  | string  | not null,  |
+| id  | int  | not null, primary key  |
+| username  | string  | not null, unique, indexed  |
+| password_digest  | string  | not null  |
+| session_token  | string  | not null, unique, indexed |
 | timestamps  | datetime  | not null  |
 
 # Routes Table
