@@ -8,8 +8,8 @@
 | password_digest  | string  | not null  |
 | session_token  | string  | not null, unique, indexed |
 | timestamps  | datetime  | not null  |
-### Users have_many :routes, :workouts
 
+User has_many :routes, :workouts
 
 ## Routes Table
 | column name  | data type  | details  |
@@ -25,6 +25,7 @@
 | elevation  | float  | not null  |
 | timestamps  | datetime  | not null  |
 
+Routes belong_to :user
 
 ## Workouts Table
 | column name  | data type  | details  |
@@ -38,3 +39,5 @@
 | duration  | int  | not null  |
 | date   | datetime  | not null  |
 | timestamps  | datetime  | not null  |
+
+Workouts belong_to :user
