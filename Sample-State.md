@@ -43,7 +43,8 @@
       },
       errors: {
         login: ["Incorrect username/password combination"],
-        chirpForm: ["Chirp body cannot be blank"],
+        workoutForm: ["Chirp body cannot be blank"],
+        routeBuilder: []
       },
-      session: { currentUserId: 25 }
+      session: { currentUserId: 2 }
     }
