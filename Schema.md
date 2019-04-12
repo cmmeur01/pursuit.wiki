@@ -25,7 +25,7 @@ User has_many :routes, :workouts
 | elevation  | float  | not null  |
 | timestamps  | datetime  | not null  |
 
-Routes belong_to :user
+Routes belong_to :user, has_many :workouts
 
 ## Workouts Table
 | column name  | data type  | details  |
