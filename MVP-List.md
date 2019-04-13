@@ -1,7 +1,5 @@
 # MVP List
 
-Pursuit, a Strava clone,  allows users to track workouts on routes created by themselves or others.
-
 ### 1. Account Creation (4/15 - 4/16)
 * Users can sign up / log in / log out
 * Users can only create routes and workouts when logged in 
