@@ -9,7 +9,7 @@ Pursuit, a Strava clone,  allows users to track workouts on routes created by th
 
 ### 2. Production README.md (4/26)
 
-### 3. Hosting on Heroku (4/26)
+### 3. Hosting on Heroku (4/15)
 
 ### 4. Creating Routes (4/17 - 4/19)
 * Users can create routes on an interactive map by choosing a start location, waypoints, and an end location. 
