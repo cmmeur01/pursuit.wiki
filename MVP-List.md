@@ -16,14 +16,14 @@ Pursuit, a Strava clone,  allows users to track workouts on routes created by th
 * Routes are shared / visible by all users on the route index. 
 
 ### 5. Saving Workouts (4/22 - 4/23)
-* Users select a route which they competed a workout on, the sport which they completed it doing, the time it took to complete, and if they wish to share the workout.
+* Users select a route which they competed a workout on, the sport which they completed it doing, and the time it took to complete.
 
 ### 6. Workout Feed (4/24)
 * Default view when logged in. 
-* Users will have options to view only their workouts, or view all currently public workouts. 
+* Users will have options to view only their workouts, or view all workouts. 
 
 ### 7. Route & Workout Stats / Totals (4/25)
-* Route show page has a leaderboard showing the fastest (public) workouts by type (running/cycling) with the username, date, speed, and rank. 
+* Route show page has a leaderboard showing the fastest workouts by type (running/cycling) with the username, date, speed, and rank. 
 * On the workout feed, the user will be able to see statistics about their workouts, total time / distance by sport, total elevation, etc. 
 
 
