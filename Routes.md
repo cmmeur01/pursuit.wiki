@@ -9,15 +9,15 @@
 * /routes
     * RouteIndex (list of all routes)
 * /routes/builder
-    * RouteBuilder (allows users to create / save new routes, all are public)
+    * RouteBuilder (allows users to create / save new routes)
 * /routes/routeId
     * RouteShow / LeaderBoard (displays route with fastest workouts for a selected sport)
 * /workouts
     * UserWorkout (shows all of the users workouts)
 * /workouts/workoutId
-    * WorkoutShow (shows individual workout if user is owner / it's public)
+    * WorkoutShow (shows individual workout)
 * /workouts/all
-    * WorkoutIndex (shows all public workouts)
+    * WorkoutIndex (shows all workouts)
 
 
 # Backend API Routes
@@ -43,12 +43,10 @@
 
 ### Workouts
 * GET /api/workouts
-    - Retrieve all PUBLIC workouts
-* GET /api/workouts/:userId
-    - Retrieve all of a users workouts
-* POST /api/workouts/:userId
-    - Create a new workout for a user
-* GET /api/user/:userId/workouts/:workoutId
-    - Retrieve a single workout (must be the owner, unless public)
+    - Retrieve all workouts
+* POST /api/workouts/:workoutId
+    - Create a new workout
+* GET /api/workouts/:workoutId
+    - Retrieve a single workout
 
 
