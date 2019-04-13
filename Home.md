@@ -3,9 +3,7 @@
 Pursuit is a fitness tracker that allows users to create workout routes as well as track their workouts on those routes. 
 
 Users can: 
-* Sign Up 
-* Log In 
-* Log Out 
+* Sign Up / Log In / Log Out 
 * Create Routes (viewable by everyone) 
 * View Leader (fastest (public) workout) for each Route
 * Log Workouts (public or private)
