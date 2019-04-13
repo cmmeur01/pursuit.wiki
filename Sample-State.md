@@ -49,8 +49,7 @@
             description: "Had one flat tire during the ride",
             sport: "cycling",
             duration: 150,
-            date: 4/12/2019,
-            shared: true
+            date: 4/12/2019
           },
           3: {
             id: 3,
@@ -59,8 +58,7 @@
             title: "Marathon practice",
             sport: "running",
             duration: 180,
-            date: 4/08/2019,
-            shared: true
+            date: 4/08/2019
           }
         }
       },
