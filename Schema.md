@@ -39,7 +39,6 @@ Routes belong_to :user, has_many :workouts
 | sport  | string  | not null , indexed |
 | duration  | int  | not null  |
 | date   | datetime  | not null  |
-| shared   | boolean  | not null, indexed  |
 | timestamps  | datetime  | not null  |
 
 Workouts belong_to :user
