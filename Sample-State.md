@@ -66,7 +66,7 @@
         loading: true/false
       },
       errors: {
-        login: ["Incorrect username/password combination"],
+        session: ["Incorrect username/password combination"],
         workoutForm: [],
         routeBuilder: ["Route must have an end point"]
       },
